@@ -1,6 +1,6 @@
 <?php
 
-namespace App\CvMaker\Shared\Infrastructure\Symfony;
+namespace App;
 
 use Symfony\Bundle\FrameworkBundle\Kernel\MicroKernelTrait;
 use Symfony\Component\HttpKernel\Kernel as BaseKernel;
